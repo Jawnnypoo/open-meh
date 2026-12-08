@@ -11,6 +11,7 @@ androidTargetSdk = "37"
 agp = "9.5.3"
 kotlin = "2.5.0"
 composeMultiplatform = "1.13.0"
+composeMaterial3 = "1.13.0"
 
 activityCompose = "1.13.0"
 androidxCore = "1.19.1"
@@ -31,6 +32,8 @@ richText = "0.20.0"
 metro = "1.6.1"
 
 [libraries]
+composeMaterial3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "composeMaterial3" }
+
 kotlinxCoroutinesCore = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
 kotlinxCoroutinesAndroid = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
 kotlinxSerializationJson = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "serializationJson" }

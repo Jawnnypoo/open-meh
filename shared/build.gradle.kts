@@ -46,7 +46,11 @@ val generateBuildKonfig by tasks.registering {
 kotlin {
     androidLibrary {
         namespace = "com.jawnnypoo.openmeh.shared"
-        compileSdk = libs.versions.androidCompileSdk.get().toInt()
+        compileSdk {
+            version = release(libs.versions.androidCompileSdk.get().toInt()) {
+                minorApiLevel = libs.versions.androidCompileSdkMinor.get().toInt()
+            }
+        }
         minSdk = libs.versions.androidMinSdk.get().toInt()
 
         androidResources {
@@ -82,7 +86,7 @@ kotlin {
             dependencies {
                 implementation(compose.runtime)
                 implementation(compose.foundation)
-                implementation(compose.material3)
+                implementation(libs.composeMaterial3)
                 implementation(compose.materialIconsExtended)
                 implementation(compose.ui)
                 implementation(compose.components.resources)

@@ -2,31 +2,33 @@
 #noinspection UnusedVersionCatalogEntry
 androidCompileSdk = "37"
 #noinspection UnusedVersionCatalogEntry
-androidMinSdk = "23"
+androidCompileSdkMinor = "1"
+#noinspection UnusedVersionCatalogEntry
+androidMinSdk = "24"
 #noinspection UnusedVersionCatalogEntry
 androidTargetSdk = "37"
 
-agp = "9.2.1"
-kotlin = "2.4.0"
-composeMultiplatform = "1.11.1"
+agp = "9.5.3"
+kotlin = "2.5.0"
+composeMultiplatform = "1.13.0"
 
 activityCompose = "1.13.0"
-androidxCore = "1.19.0"
+androidxCore = "1.19.1"
 androidxBrowser = "1.10.0"
-androidxNavigation3 = "1.1.1"
+androidxNavigation3 = "1.2.0"
 
-workManager = "2.11.2"
+workManager = "2.12.0"
 coroutines = "1.11.0"
-serializationJson = "1.11.0"
+serializationJson = "1.13.0"
 kotlinxDatetime = "0.8.0"
 materialComponents = "1.14.0"
 multiplatformSettings = "1.3.0"
 
-coil = "3.5.0"
-ktor = "3.5.0"
-kermit = "2.1.0"
+coil = "3.7.0"
+ktor = "3.6.2"
+kermit = "2.2.0"
 richText = "0.20.0"
-metro = "1.2.1"
+metro = "1.6.1"
 
 [libraries]
 kotlinxCoroutinesCore = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
